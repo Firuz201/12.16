@@ -1,0 +1,119 @@
+namespace ConsoleApp18
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            int[] numbers = {44, 6, 7, 89, 124, 67 };
+            //for (int i = 0; i < 5; i++)
+            //{
+            //    numbers[i] = i + 1;
+            //}
+
+            foreach (var number in numbers)
+            {
+                System.Console.WriteLine(number);
+            }
+
+            int biggest = 0;
+            for (int i = 0; i < 5; i++)
+            {
+                if (numbers[i] > biggest)
+                {
+                    biggest = numbers[i];
+                }
+            }
+
+            Console.WriteLine($"Biggest number is: {biggest}");
+
+
+            int sum = 0;
+            foreach (var number in numbers)
+            {
+                sum += number;
+            }
+
+            Console.WriteLine($"Sum is: {sum}");
+
+            int average = sum / numbers.Length;
+            Console.WriteLine($"Average is: {average}");
+
+
+            Console.Write("All even numbers: ");
+            for (int i = 0; i < numbers.Length; i++)
+            {
+                if (numbers[i] % 2 == 0)
+                {
+                    Console.Write(numbers[i] + " ");
+                }
+            }  
+            Console.WriteLine();
+            Console.Write("All numbers in reverse order: ");
+            for (int i = numbers.Length - 1; i > -1 ; i--)
+            {
+                Console.Write(numbers[i] + " ");
+            }
+            Console.WriteLine();
+
+
+            List<string> str = new List<string> { };
+            str.Add("Banana");
+            str.Add("Apple");
+            str.Add("Pineapple");
+            str.Add("Orange");
+            str.Add("Grapes");
+            str.Add("Asgdg");
+
+            int HighestLength = 0;
+            int index = -1;
+
+            for (int i = 0; i < str.Count; i++)
+            {
+                if (str[i].Length > HighestLength)
+                {
+                    HighestLength = str[i].Length;
+                    index = i;
+                }
+            }
+            Console.WriteLine($"The longest string is: {str[index]}");
+
+
+            str.Remove("Orange");
+            Console.WriteLine();
+
+            for (int i = 0;i < str.Count; i++)
+            {
+                Console.Write(str[i] + " ");
+            }
+            Console.WriteLine();
+            str.Sort();
+            for (int i = 0; i < str.Count; i++)
+            {
+                Console.Write(str[i] + " ");
+            }
+
+            Console.WriteLine();
+            Console.Write("A only: ");
+
+            for (int i = 0; i < str.Count; i++)
+            {
+                if (str[i][0] == 'A')
+                {
+                    Console.Write(str[i] + " ");
+                }
+            }
+            Console.WriteLine();
+
+            bool AreThereDuplicates = false;
+
+            for (int i = 0; i < str.Count - 1; i++)
+            {
+                for (int j = i + 1; j < str.Count; j++)
+                {
+
+                }
+            }
+          
+        }
+    }
+}
